@@ -1,0 +1,11 @@
+.warning{
+    background-color: orange !important;
+    color: black !important;
+    border: radius 20px;
+}
+
+.success{
+    background-color: green !important;
+    color: white !important;
+    border: radius 8px !important;
+}
